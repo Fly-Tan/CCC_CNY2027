@@ -19,8 +19,10 @@ CCC_CNY2027/
 │       ├── footer-ngu-ee-ong.webp
 │       ├── footer-yuen-jie-qi.webp
 │       └── footer-janice-koo-mei-rui.webp
-└── docs/
-    └── CNY2027-Marketing-Proposal-v1.1.6.pdf
+├── docs/
+│   └── CNY2027-Marketing-Proposal-v1.1.6.pdf
+└── templates/
+    └── cny2027-letterhead-template-v2.docx   # A4 letterhead, logo + footer rule
 ```
 
 ## Documents
@@ -28,6 +30,7 @@ CCC_CNY2027/
 | File | Description | Pages | Version | Date |
 |---|---|---|---|---|
 | `docs/CNY2027-Marketing-Proposal-v1.1.6.pdf` | Full marketing proposal — club introduction, past events, event overview, sponsorship details, conclusion and contacts | 16 | v1.1.6 | 25 Nov 2026 |
+| `templates/cny2027-letterhead-template-v2.docx` | A4 letterhead template: CNY logo top, rule and campaign line at the foot | 1 | v2 | — |
 
 **Proposal credits** — drafted by Yuen Ming Kit (阮铭杰), designed by Ma Zhicheng (马致程), reviewed by Ethan Chan Sing Hong (陈莨洭).
 
@@ -55,11 +58,24 @@ The `assets/` folder holds the web banners used in the CNY 2027 Power Automate e
 - Naming: `email-header-<campaign>.webp` and `footer-<full-name-kebab-case>.webp`.
 - When a team member changes, add a new `footer-<name>.webp`; do not overwrite an existing banner, so older mail references stay valid.
 
+## Letterhead template
+
+`templates/cny2027-letterhead-template-v2.docx` is the A4 stationery used for official letters. The artwork is one transparent 2481 × 3508 px PNG anchored to the page centre, so it prints identically at any margin setting.
+
+| Element | Position from top of page |
+|---|---|
+| CNY logo lockup | 0.9 – 3.6 cm |
+| Footer rule | 27.9 cm |
+| "Chinese New Year 2027" / "Year of the GOAT" | 28.3 – 28.7 cm |
+
+When a document is built on this template, keep body text between **3.9 cm** and **27.7 cm** from the top so it clears the logo and the footer rule.
+
 ## Version history
 
 | Version | Date | Change |
 |---|---|---|
 | v1.1.6 | 25 Nov 2026 | Proposal and email signature assets as published |
+| v2 | 10 Dec 2026 | Added CNY 2027 letterhead template |
 
 ---
 
