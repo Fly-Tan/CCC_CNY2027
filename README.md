@@ -1,0 +1,66 @@
+# CCC CNY 2027 — 喜气洋洋 YOUNG
+
+Documentation and brand assets for the **UTP Chinese Cultural Club (UTPCCC)** Chinese New Year 2027 campaign, *喜气洋洋 YOUNG*, and its Power Automate email workflow.
+
+---
+
+## Repository structure
+
+```
+CCC_CNY2027/
+├── README.md
+├── assets/
+│   ├── email-header-cny2027.webp          # shared campaign header banner (1200×360)
+│   └── footers/                           # per-member email footer banners (1200×360)
+│       ├── footer-yuen-ming-kit.webp
+│       ├── footer-tan-hock-lai.webp
+│       ├── footer-tang-xiang-en.webp
+│       ├── footer-sharon-chung-yi-wen.webp
+│       ├── footer-ngu-ee-ong.webp
+│       ├── footer-yuen-jie-qi.webp
+│       └── footer-janice-koo-mei-rui.webp
+└── docs/
+    └── CNY2027-Marketing-Proposal-v1.1.6.pdf
+```
+
+## Documents
+
+| File | Description | Pages | Version | Date |
+|---|---|---|---|---|
+| `docs/CNY2027-Marketing-Proposal-v1.1.6.pdf` | Full marketing proposal — club introduction, past events, event overview, sponsorship details, conclusion and contacts | 16 | v1.1.6 | 25 Nov 2026 |
+
+**Proposal credits** — drafted by Yuen Ming Kit (阮铭杰), designed by Ma Zhicheng (马致程), reviewed by Ethan Chan Sing Hong (陈莨洭).
+
+## Email signature assets
+
+The `assets/` folder holds the web banners used in the CNY 2027 Power Automate email flow. Each message pairs the shared header with the sender's personal footer.
+
+**Header** — `assets/email-header-cny2027.webp`: campaign lockup, shared by all senders.
+
+**Footers** — one per PR & Sponsorship team member:
+
+| File | Name | 姓名 | Role | Phone | Email |
+|---|---|---|---|---|---|
+| `footer-yuen-ming-kit.webp` | Yuen Ming Kit | 阮铭杰 | HOD of PR and Sponsorship | +60 10-837 8475 | yuen_25013978@utp.edu.my |
+| `footer-tan-hock-lai.webp` | Tan Hock Lai | 陈福铢 | AHOD of PR and Sponsorship | +60 16-509 7328 | tan_25013902@utp.edu.my |
+| `footer-tang-xiang-en.webp` | Tang Xiang En | 邓祥恩 | Supervisor of PR and Sponsorship | +60 11-1151 2093 | xiang_25014792@utp.edu.my |
+| `footer-sharon-chung-yi-wen.webp` | Sharon Chung Yi Wen | 钟怡雯 | Committee of PR and Sponsorship | +60 16-660 7272 | sharon_25000303@utp.edu.my |
+| `footer-ngu-ee-ong.webp` | Ngu Ee Ong | 吴宜恩 | Committee of PR and Sponsorship | +60 19-818 9635 | ee_24006532@utp.edu.my |
+| `footer-yuen-jie-qi.webp` | Yuen Jie Qi | 袁洁期 | Committee of PR and Sponsorship | +60 16-511 2685 | jie_24005727@utp.edu.my |
+| `footer-janice-koo-mei-rui.webp` | Janice Koo Mei Rui | 辜美睿 | Committee of PR and Sponsorship | +60 17-328 4712 | janice_24005885@utp.edu.my |
+
+### Conventions
+
+- Format: WebP, 1200 × 360 px, RGB — sized for a 600 px wide email column at 2× density.
+- Naming: `email-header-<campaign>.webp` and `footer-<full-name-kebab-case>.webp`.
+- When a team member changes, add a new `footer-<name>.webp`; do not overwrite an existing banner, so older mail references stay valid.
+
+## Version history
+
+| Version | Date | Change |
+|---|---|---|
+| v1.1.6 | 25 Nov 2026 | Proposal and email signature assets as published |
+
+---
+
+© UTP Chinese Cultural Club. The organiser reserves the right of final interpretation of all contents.
