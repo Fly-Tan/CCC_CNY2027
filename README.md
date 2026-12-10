@@ -70,12 +70,15 @@ The `assets/` folder holds the web banners used in the CNY 2027 Power Automate e
 
 When a document is built on this template, keep body text between **3.9 cm** and **27.7 cm** from the top so it clears the logo and the footer rule.
 
+**Page background: `#FFF6E9`.** The colour is baked into the letterhead image rather than set as a Word page colour, so it survives printing, PDF export and Google Docs — Word's own page-colour setting does not print by default.
+
 ## Version history
 
 | Version | Date | Change |
 |---|---|---|
 | v1.1.6 | 25 Nov 2026 | Proposal and email signature assets as published |
 | v2 | 10 Dec 2026 | Added CNY 2027 letterhead template |
+| v2 | 10 Dec 2026 | Template background set to `#FFF6E9` |
 
 ---
 
